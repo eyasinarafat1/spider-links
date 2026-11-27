@@ -1,0 +1,200 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+  <style>
+  
+   body {
+     background: linear-gradient(135deg, #090014, #16002e, #001b35);
+     text-align: center;
+     font-family: Arial;
+     margin: 0;
+     padding: 20px 10px;
+ }
+
+ /* logo Animation */
+
+.logo-circle {
+    width: 150px;
+    height: 150px;
+    margin: 50px auto;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-circle::before {
+    content: "";
+    position: absolute;
+    inset: -12px;
+    border-radius: 50%;
+    background: conic-gradient(
+        transparent 0deg,
+        #00d4ff 60deg,
+        #a020f0 120deg,
+        transparent 180deg,
+        #ff004c 240deg,
+        #00d4ff 300deg,
+        transparent 360deg
+    );
+
+    animation: energy 3s linear infinite;
+    filter: blur(1px);
+}
+
+.logo-circle::after {
+    content: "";
+    position: absolute;
+    inset: -7px;
+    border-radius: 50%;
+    background: #090014;
+}
+
+.logo-circle img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes energy {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/*Channel Name */
+
+h1 {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: 7px;
+    background: linear-gradient(90deg, #00d4ff, #a020f0, #ff004c);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+}
+
+h5 {
+   font-size: 17px;
+   font-weight: normal;
+   color: gray;
+   margin-bottom: 50px;
+}
+
+/* Social Media Boxes */
+
+.social-box {
+    background: rgba(255,255,255,0.08);
+    padding: 18px;
+    margin: 18px auto;
+    max-width: 450px;
+    border: 1px solid #444;
+    border-radius: 18px;
+    transition: 0.4s;
+}
+
+.social-box:hover {
+    transform: translateY(-6px);
+    border-color: #00d4ff;
+    box-shadow: 0 0 20px #00d4ff;
+}
+
+.social-box a {
+    color: white;
+}
+
+h1 {
+     font-size: 40px;
+       letter-spacing: 5px;
+       background: linear-gradient(90deg, #00d4ff, #b026ff);
+       background-clip: text;
+     -webkit-text-fill-color: transparent;
+}
+
+ h4 {
+    font-size: 22px;
+       color: rgb(253, 249, 253);
+       font-weight: bold;
+        letter-spacing: 2px;
+       margin-top: 20px;
+       margin-bottom: 15px;
+    text-shadow: 0 0 10px #1c1fd6;
+}
+
+a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    gap: 20px;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+
+a img {
+   width: 55px;
+   height: 55px;
+   object-fit: contain;
+}
+
+.social-name {
+   flex: 1;
+   font-size: 28px;
+}
+
+.arrow {
+    margin-left: auto;
+    font-size: 28px;
+}
+    </style>
+
+  </head>
+
+<!--channel logo-->
+<body>
+  <div class="logo-circle">
+<img src="./2ndpic/channels4_profile.jpg" style="border-radius: 50% ;">
+</div> 
+    
+    <h1>SPIDER</h1>
+    <h4>Welcome To My Official Links</h4>
+<div class="social-box">
+   <a href="https://facebook.com/share/14yLuDy1TmH/">
+    <img src="./2ndpic/fb (2).png" width="50">
+    FaceBook
+    <span class="arrow">&gt;</span>
+   </a>
+</div>
+  
+<div class="social-box">
+ <a href="https://youtube.com/@PLAYVERSE1x">
+     <img src="./2ndpic/yt.png" width="50">
+     YouTube
+     <span class="arrow">&gt;</span>
+   </a>
+ </div>
+
+ <div class="social-box">
+   <a href="https://instagram.com/milli_onair_99?avpt=ZDhwaHd2NnBtZmxo">
+      <img src="./2ndpic/insta (2).png" width="40">
+      Instagram
+     <span class="arrow">&gt;</span>
+   </a>
+ </div>
+
+ <div class="social-box">
+   <a href="https://tiktok.com/@spider_ff_1x">
+      <img src="./2ndpic/tiktok.png" width="48" >
+      TikTok
+      <span class="arrow">&gt;</span>
+   </a>
+ </div>
+
+ </body>
